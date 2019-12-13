@@ -1,0 +1,2 @@
+When referring to the Call Stack, engineers are speaking about the stack data structure that stores information about the active subroutines of a computer program. A subroutine is a sequence of program instructions that perform a specific task, packaged as a unit and can be used in programs wherever the task should be performed. I would think of a subroutine as a method or a function.
+The main purpose of the Call Stack is to keep track of the point to which each active subroutine should return control when it finishes executing.
